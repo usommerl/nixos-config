@@ -18,6 +18,7 @@
     ./starship.nix
     ./swaylock.nix
     ./vifm.nix
+    ./worktrunk.nix
     ./zathura.nix
     ./zoxide.nix
   ];
