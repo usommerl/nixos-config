@@ -1,6 +1,7 @@
 {
   imports = [
     ./alacritty.nix
+    ./antigravity-cli.nix
     ./atuin.nix
     ./claude-code.nix
     ./direnv.nix
