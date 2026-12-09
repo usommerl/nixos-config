@@ -11,6 +11,7 @@
     ./google-chrome.nix
     ./hyprland.nix
     ./keychain.nix
+    ./mcp.nix
     ./neovim
     ./nh.nix
     ./pulsemixer.nix
