@@ -2,7 +2,12 @@
   programs.atuin = {
     enable = true;
     enableFishIntegration = true;
+    # systemd user service + socket; required for thread capture
+    daemon.enable = true;
     settings = {
+      # Capture AI coding agent sessions (Claude Code, Codex, ...) as threads
+      threads.capture = true;
+
       # Execute the selected command immediately; press Tab to edit it instead
       enter_accept = true;
 
