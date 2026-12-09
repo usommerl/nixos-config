@@ -8,6 +8,7 @@
     ./feh.nix
     ./firefox.nix
     ./fish.nix
+    ./gh.nix
     ./git.nix
     ./google-chrome.nix
     ./hyprland.nix
