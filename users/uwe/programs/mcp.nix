@@ -1,8 +1,18 @@
-{ pkgs, lib, ... }:
+{
+  config,
+  pkgs,
+  lib,
+  ...
+}:
 {
   programs.mcp = {
     enable = true;
     servers = {
+      # Shell history search; uses the same package as programs.atuin
+      atuin = {
+        command = lib.getExe config.programs.atuin.package;
+        args = [ "mcp" ];
+      };
       nixos = {
         command = lib.getExe pkgs.mcp-nixos;
       };
